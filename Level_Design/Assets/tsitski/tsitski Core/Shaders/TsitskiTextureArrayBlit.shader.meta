@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 51a90038355d0944787fa63d5ce07b1d
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416938
+  packageName: tsitski ProBuilder Tools
+  packageVersion: 1.7
+  assetPath: Assets/tsitski/tsitski Core/Shaders/TsitskiTextureArrayBlit.shader
+  uploadId: 1096014
